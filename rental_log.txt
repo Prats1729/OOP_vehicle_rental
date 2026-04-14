@@ -1,0 +1,8 @@
+Customer: Alice Johnson, License: L98765, Vehicle: C001, Days: 5, Bill: $1200
+-----------------------------------
+Customer: Alice Johnson, License: L98765, Vehicle: C002, Days: 5, Bill: $900
+-----------------------------------
+Customer: Prats1729, License: L12345, Vehicle: C003, Days: 4, Bill: $1200
+-----------------------------------
+Customer: Prats1729, License: L12345, Vehicle: B001, Days: 2, Bill: $90
+-----------------------------------
